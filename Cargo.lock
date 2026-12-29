@@ -167,9 +167,9 @@ checksum = "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527"
 
 [[package]]
 name = "chrono"
-version = "0.4.45"
+version = "0.4.46"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1aa79e62e7697b8e29b513a68abacf485adcd1fe8284a4316c5ae868e6633327"
+checksum = "5431821880927e54cba8ee9780c01a498b96e7ae3e8fc9916bdd85c073c1e8cb"
 dependencies = [
  "iana-time-zone",
  "js-sys",
@@ -674,9 +674,9 @@ checksum = "bbd2bcb4c963f2ddae06a2efc7e9f3591312473c50c6685e1f298068316e66fe"
 
 [[package]]
 name = "libc"
-version = "0.2.191"
+version = "0.2.192"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
+checksum = "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308"
 
 [[package]]
 name = "libm"
@@ -1562,15 +1562,17 @@ dependencies = [
 
 [[package]]
 name = "termlens"
-version = "0.11.10"
+version = "0.11.16"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3d46141c13531ee6b3235c4f6e4d2e8f2690343ba62bc91076abca30533291cc"
+checksum = "2fa32da40e189a4777afc0669d96d3afa8ecf37f0a33d062ea457542eb01d538"
 dependencies = [
+ "filedescriptor",
  "insta",
  "libc",
  "miniz_oxide",
  "portable-pty",
  "regex",
+ "regex-syntax",
  "serde",
  "serde_json",
  "thiserror 2.0.20",
