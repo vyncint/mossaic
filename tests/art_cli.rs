@@ -2575,7 +2575,7 @@ fn the_help_prices_commits_the_way_the_report_does() {
 /// A full-width picture is 7 x 53 = 371 cells against a year of 365, and the
 /// preview table counted all of them — so it disagreed with the header
 /// directly above it and with what `--write` makes, immediately after a note
-/// saying cells had been dropped. The four shipped templates cannot catch
+/// saying cells had been dropped. The shipped templates cannot catch
 /// this: all of them are drawn clear of the partial weeks across 2000-2100,
 /// which is why this plants its own ink there.
 ///
