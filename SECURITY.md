@@ -33,7 +33,8 @@ What the project does continuously, enforced by required CI on every change:
   terminal without going through the renderer, which writes cells, not bytes.
 - **Dependency policy** (`cargo-deny` job): RUSTSEC advisories, yanked crates,
   a license allowlist and crates.io-only sources, on every PR, with weekly
-  grouped Dependabot updates.
+  grouped Dependabot updates. Accepted notices are in `deny.toml`, each with
+  its reason.
 - **Workflow security** (`zizmor` job at `--persona=pedantic`): every GitHub
   Action pinned to a full commit SHA, checkouts that do not persist
   credentials, a read-only workflow token by default. Accepted findings are
@@ -100,8 +101,8 @@ since. Each has a regression test named after it in `src/render_tests.rs`.
 Not affected, and checked: the `gh` invocation builds an argument vector and
 never a shell string; the Action passes every input through `env:` rather than
 interpolating it into `run:`, and audits clean under `zizmor --persona=pedantic`
-including the composite action itself; every advisory that has ever touched a
-crate in this tree is patched in the version the lockfile pins.
+including the composite action itself; every vulnerability that has ever been
+reported in a crate of this tree is patched in the version the lockfile pins.
 
 ## Scope
 
