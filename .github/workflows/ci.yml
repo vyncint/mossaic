@@ -87,7 +87,7 @@ jobs:
       # This renders every screen the suite left behind — and every insta
       # `.snap.new` — into the job summary, with SVG and HTML uploaded. It
       # installs termlens-cli itself, so nothing else here has to.
-      - uses: vyncint/termlens/.github/actions/report@f4bcbfe4d47f91723a71ccfb685277683615ec1d # v0.11.11
+      - uses: vyncint/termlens/.github/actions/report@9d7ba19ad0854b08f0aeeafa931b63cf571fb6ef # v0.11.16
         if: failure()
         with:
           name: termlens-report-${{ matrix.os }}
