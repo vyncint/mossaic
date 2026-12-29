@@ -9,6 +9,12 @@ listed under a **Changed** or **Removed** heading.
 
 ## [Unreleased]
 
+### Added
+
+- **A fifth template, `owl`** (#162): a crescent moon, two stars and a horned
+  owl on a branch, drawn by @NoctuaCoder. `mossaic-art --template owl` draws
+  it in 77 days and 216 commits.
+
 ## [0.9.0] - 2026-10-30
 
 ### Added

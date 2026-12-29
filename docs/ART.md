@@ -236,7 +236,7 @@ mossaic-art --list-templates                # what there is, with thumbnails
 mossaic-art --template dragon --year 2027   # draw one
 ```
 
-Four ship with it, and every one of them is a file in
+Five ship with it, and every one of them is a file in
 [`art/templates/`](../art/templates):
 
 | name | what it is |
@@ -245,6 +245,7 @@ Four ship with it, and every one of them is a file in
 | `wave` | one clean sine rolling across the year |
 | `pulse` | a heartbeat trace: a quiet line, a spike every few weeks |
 | `invader` | a space invader, centred |
+| `owl` | a horned owl on a branch, under a crescent moon |
 
 They are worth reading as much as drawing: each is seven lines of digits, and
 copying one into your own file is the quickest way to start.

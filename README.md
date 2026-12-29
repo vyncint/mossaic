@@ -318,8 +318,8 @@ That is `--template dragon` on 2027 — 146 days, 442 commits — drawn by the s
 rasteriser that draws the chart, so it is what the graph will actually look
 like rather than an impression of it.
 
-Four templates ship with it — `dragon`, `wave`, `pulse` and `invader` — and
-each is a seven-line text file you can copy and edit. `--template NAME` also
+Five templates ship with it — `dragon`, `wave`, `pulse`, `invader` and `owl` —
+and each is a seven-line text file you can copy and edit. `--template NAME` also
 finds your own `NAME.art` in `./templates/` or `~/.config/mossaic/templates/`
 (`$XDG_CONFIG_HOME/mossaic/templates/` when that is set), and a file there
 shadows a built-in of the same name.
