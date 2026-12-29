@@ -7,6 +7,16 @@ all-features = true
 [advisories]
 version = 2
 yanked = "deny"
+# Every notice accepted here says why, and when to look at it again. Only that
+# one notice is accepted: the next one about the same crate fails the job.
+ignore = [
+    # chrono's author has stopped maintaining it and recommends jiff
+    # (2026-11-17). No vulnerability is known. `NaiveDate` is in the signatures
+    # of mossaic's public functions, so leaving chrono breaks the library's
+    # users and belongs in a 0.x release of its own. Look at it again when the
+    # next such release is planned.
+    { id = "RUSTSEC-2026-0543", reason = "chrono is unmaintained (no vulnerability); NaiveDate is part of the library's public API, so replacing it is a breaking release of its own" },
+]
 
 [licenses]
 version = 2
