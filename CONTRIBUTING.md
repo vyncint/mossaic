@@ -348,6 +348,12 @@ cycle a cell, the mouse to paint directly, `u` to undo, `s` to save. It shows
 what the picture would cost in commits as you draw it, and how well its
 shades will separate for a reader on any palette GitHub ships.
 
+The program needs nothing more than the file. So that people find the picture,
+name it in four more places: the sentence in `README.md` that lists the
+templates, the table in `docs/ART.md`, the list in `tests/canvas_pty.rs`, and a
+line under `[Unreleased]` in `CHANGELOG.md`. If you leave these out, a
+maintainer adds them.
+
 Five rules are checked by the test suite, so a mistake is a failing test with
 the reason rather than a broken `--template` for whoever tries it first:
 

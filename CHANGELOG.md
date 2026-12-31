@@ -9,6 +9,8 @@ listed under a **Changed** or **Removed** heading.
 
 ## [Unreleased]
 
+## [0.9.1] - 2026-12-31
+
 ### Added
 
 - **A fifth template, `owl`** (#162): a crescent moon, two stars and a horned
@@ -18,6 +20,17 @@ listed under a **Changed** or **Removed** heading.
   beneath a crescent moon, surrounded by hearts and stars, drawn by
   @dawn2cool. `mossaic-art --template moon-watchers` draws it in 105 days and
   296 commits.
+
+### Changed
+
+- **Newer dependencies** (#159, #161). `serde_json` 1.0.157 replaces a version
+  with three published vulnerabilities (RUSTSEC-2026-0649, 0650 and 0659).
+  0.9.0 is not affected: two of them need an optional feature of `serde_json`
+  that mossaic does not switch on, and the third needs a map with `bool` keys,
+  which mossaic does not read. `serde` and `pin-project-lite` leave versions
+  that were yanked from crates.io. `chrono` is no longer maintained and stays
+  for now: no vulnerability is known, and its `NaiveDate` is part of the
+  library's public functions.
 
 ## [0.9.0] - 2026-10-30
 
@@ -1417,7 +1430,8 @@ there was none.
 
 [termlens]: https://github.com/vyncint/termlens
 
-[Unreleased]: https://github.com/vyncint/mossaic/compare/v0.9.0...HEAD
+[Unreleased]: https://github.com/vyncint/mossaic/compare/v0.9.1...HEAD
+[0.9.1]: https://github.com/vyncint/mossaic/compare/v0.9.0...v0.9.1
 [0.9.0]: https://github.com/vyncint/mossaic/compare/v0.8.1...v0.9.0
 [0.8.1]: https://github.com/vyncint/mossaic/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/vyncint/mossaic/compare/v0.7.0...v0.8.0

@@ -621,7 +621,7 @@ arrive rather than be asked for:
 
 ```yaml
 - id: art
-  uses: vyncint/mossaic/action@v0.9.0
+  uses: vyncint/mossaic/action@v0.9.1
   with:
     text: VYNCINT
     year: "2027"

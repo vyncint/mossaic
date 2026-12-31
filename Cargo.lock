@@ -789,7 +789,7 @@ dependencies = [
 
 [[package]]
 name = "mossaic"
-version = "0.9.0"
+version = "0.9.1"
 dependencies = [
  "chrono",
  "libc",
