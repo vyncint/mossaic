@@ -14,8 +14,10 @@ listed under a **Changed** or **Removed** heading.
 - **A fifth template, `owl`** (#162): a crescent moon, two stars and a horned
   owl on a branch, drawn by @NoctuaCoder. `mossaic-art --template owl` draws
   it in 77 days and 216 commits.
-- The `moon-watchers` template by @dawn2cool shows two cats sitting together
-  beneath a crescent moon, surrounded by hearts and stars.
+- **A sixth template, `moon-watchers`** (#163): two cats sitting together
+  beneath a crescent moon, surrounded by hearts and stars, drawn by
+  @dawn2cool. `mossaic-art --template moon-watchers` draws it in 105 days and
+  296 commits.
 
 ## [0.9.0] - 2026-10-30
 
