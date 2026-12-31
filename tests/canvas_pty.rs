@@ -67,7 +67,7 @@ fn list_templates_shows_a_picture_and_not_just_a_name() -> termlens::Result<()> 
 
     // Every template in the catalogue, not just the first: a listing that
     // silently stopped after one would satisfy the assertions above.
-    for name in ["dragon", "invader", "owl", "pulse", "wave"] {
+    for name in ["dragon", "invader", "moon-watchers", "owl", "pulse", "wave"] {
         assert!(
             text.contains(name),
             "{name} is missing from the catalogue:\n{text}"
